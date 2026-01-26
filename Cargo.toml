@@ -4,28 +4,26 @@ description = "mdBook pre- and post-processor to help munge (a subset of) the To
 version = "0.0.1"
 readme = "README.md"
 
-edition.workspace = true
-authors.workspace = true
-homepage.workspace = true
-repository.workspace = true
-documentation.workspace = true
-license.workspace = true
-
-# Don't publish this as part of a Topiary release
-publish = false
+edition = "2024"
+authors = ["Tweag"]
+homepage = "https://topiary.tweag.io"
+repository = "https://github.com/topiary/mdbook-manmunge"
+documentation = "https://topiary.tweag.io/book"
+license = "MIT"
 
 [[bin]]
 name = "mdbook-manmunge"
 path = "src/main.rs"
 
 [dependencies]
-clap = { workspace = true, features = ["derive"] }
-env_logger.workspace = true
-itertools.workspace = true
-log.workspace = true
-mdbook = { workspace = true, default-features = false }
-pulldown-cmark-to-cmark.workspace = true
-pulldown-cmark.workspace = true
-semver.workspace = true
-serde_json.workspace = true
-url.workspace = true
+clap = { version = "4.5", features = ["derive"] }
+env_logger = "0.11"
+itertools = "0.11"
+log = "0.4"
+mdbook = { version = "0.4.47", default-features = false }
+pulldown-cmark = "0.13.0"
+pulldown-cmark-to-cmark = "21.0.0"
+semver = "1.0.26"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+url = "2.5.4"
