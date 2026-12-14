@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This crate is unmaintained. Please use [`mdbook-madman`](https://github.com/topiary/mdbook-madman), instead.
+
 # `mdbook-manmunge`
 
 mdBook pre- and post-processor to help munge (a subset) of the Topiary
